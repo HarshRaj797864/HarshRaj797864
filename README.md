@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Harsh Raj</h1>
 
 
-<hr/>
-
 <h2>👨‍🎓 About Me</h2>
 
 <p>
