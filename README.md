@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm Harsh Raj</h1>
-<h3 align="center">
-2nd Year Computer Science Undergraduate | Full Stack Developer | Systems Architect
-</h3>
+
 
 <hr/>
 
