@@ -22,7 +22,7 @@ performance, and maintainability. My work spans <b>production backend engineerin
 <hr/>
 
 <p align="center">
-  <img src="assets/banner.png" width="900"/>
+  <img src="assets/Screenshot%202026-02-01%20224758.png" alt="Hello, nice to meet you" width="900"/>
 </p>
 
 <h2>💼 Experience</h2>
