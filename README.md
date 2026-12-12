@@ -33,7 +33,7 @@ I build backend systems and simulators, and I measure how they behave. Working t
 <h2>📌 Featured Projects</h2>
 
 <h3>🧠 <a href="https://github.com/HarshRaj797864/COALESCE-Hashed-Perceptron-Cache-Replacement-Policy">COALESCE</a></h3>
-<p>Extends the <b>ChampSim</b> cache simulator so the threads of one program share memory with coherent caches, validated against gem5. <i>C++ · Intel Pin</i></p>
+<p>Extends the <b>ChampSim</b> cache simulator to run multi-threaded programs: threads share memory, private caches stay coherent, and locks and barriers are replayed. Checked against gem5 on the same programs. <i>C++ · Intel Pin · gem5</i></p>
 
 <h3>⚡ <a href="https://marketplace.visualstudio.com/items?itemName=harshraj797864.cp-pilot">CP Pilot</a></h3>
 <p>VS Code extension for competitive programming: one-click import from 100+ judges, a local judge for 7 languages. Published on the VS Code Marketplace and Open VSX. <i>TypeScript</i></p>
